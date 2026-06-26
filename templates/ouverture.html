@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notification GLPI</title>
+</head>
+<body style="margin:0;padding:0;background:#1a1a1a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#f0f0f0;">
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;padding:30px 16px;">
+  <tr>
+    <td align="center">
+
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:540px;background:#2a2a2a;border-radius:16px;border:1px solid rgba(255,255,255,0.07);box-shadow:0 18px 40px rgba(0,0,0,0.55);">
+        <tr>
+          <td style="padding:28px 28px 0 28px;">
+
+            <!-- En-tête entreprise -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="58" valign="middle">
+                  <img src="https://placehold.co/96x96/2a2a2a/888888?text=LOGO"
+                       alt="Logo" width="48" height="48"
+                       style="border-radius:50%;display:block;object-fit:cover;filter:grayscale(100%);">
+                </td>
+                <td valign="middle" style="padding-left:12px;">
+                  <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.14em;color:#888888;margin-bottom:3px;">Votre Entreprise</div>
+                  <div style="font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#f0f0f0;">Notification GLPI</div>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Divider -->
+            <div style="height:1px;background:linear-gradient(to right,transparent,#666666,transparent);margin:16px 0;opacity:0.8;"></div>
+
+            <!-- Badge statut + ID -->
+            <div style="margin-bottom:8px;">
+              <span style="display:inline-block;background:rgba(255,255,255,0.08);color:#dddddd;border:1px solid rgba(255,255,255,0.2);border-radius:999px;padding:4px 13px;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;">
+                ##ticket.status##
+              </span>
+              <span style="margin-left:10px;font-size:0.78rem;color:#666666;letter-spacing:0.06em;">#####ticket.id##</span>
+            </div>
+
+            <!-- Titre -->
+            <div style="font-size:1.05rem;font-weight:700;color:#f0f0f0;margin-bottom:8px;line-height:1.35;">Titre : ##ticket.title##</div>
+
+            <!-- Description -->
+            <div style="font-size:0.875rem;color:#aaaaaa;line-height:1.6;margin-bottom:20px;">Description : ##ticket.description##</div>
+
+            <!-- Grille infos -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:18px;">
+
+              <!-- Demandeur / Technicien -->
+              <tr>
+                <td width="48%" valign="top" style="padding-right:6px;padding-bottom:8px;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0"
+                         style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;">
+                    <tr>
+                      <td style="padding:10px 13px;">
+                        <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:#777777;margin-bottom:3px;">Demandeur</div>
+                        <div style="font-size:0.88rem;font-weight:700;color:#f0f0f0;">##ticket.authors##</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="48%" valign="top" style="padding-left:6px;padding-bottom:8px;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0"
+                         style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;">
+                    <tr>
+                      <td style="padding:10px 13px;">
+                        <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:#777777;margin-bottom:3px;">Technicien</div>
+                        <div style="font-size:0.88rem;font-weight:700;color:#f0f0f0;">##ticket.assigntogroups## ##ticket.assigntousers##</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- Ouverture pleine largeur -->
+              <tr>
+                <td colspan="2" valign="top">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0"
+                         style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;">
+                    <tr>
+                      <td style="padding:10px 13px;">
+                        <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:#777777;margin-bottom:3px;">Ouverture</div>
+                        <div style="font-size:0.88rem;font-weight:700;color:#f0f0f0;">##ticket.creationdate##</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+            </table>
+
+            <!-- Bouton CTA -->
+            <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td>
+                  <a href="##ticket.url##"
+                     style="display:inline-block;background:#ffffff;color:#111111;text-decoration:none;border-radius:999px;padding:10px 22px;font-size:0.84rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;box-shadow:0 6px 14px rgba(0,0,0,0.45);">
+                    Voir le ticket
+                  </a>
+                </td>
+              </tr>
+            </table>
+
+          </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+          <td style="padding:14px 28px 20px 28px;border-top:1px solid rgba(255,255,255,0.07);">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="font-size:0.72rem;color:#666666;">
+                  Envoyé par <strong style="color:#cccccc;">GLPI · Votre Entreprise</strong>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
