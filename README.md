@@ -1,5 +1,7 @@
 # ✉️ GLPI Notification Templates
 
+![Aperçu du projet glpi-notification-templates](docs/banner.png)
+
 > Modèles d'emails HTML modernes et responsives pour les **notifications de tickets GLPI** — thème sombre, prêts à l'emploi, un modèle par action (ouverture, mise à jour, fermeture, suppression).
 
 Ce projet fournit des **gabarits HTML** soignés pour remplacer les notifications email par défaut de GLPI. Chaque modèle utilise le système de **balises GLPI** (`##ticket.title##`, `##FOREACHfollowups##`, etc.) et est conçu selon les contraintes réelles de l'email HTML (mise en page en tableaux, styles *inline*) pour un rendu fiable sur la majorité des clients de messagerie, y compris Outlook.
